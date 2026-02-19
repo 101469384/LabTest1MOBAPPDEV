@@ -15,3 +15,4 @@ struct LabTest1_Sofiia_BeliakApp: App {
         }
     }
 }
+

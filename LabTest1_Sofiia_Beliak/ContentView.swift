@@ -35,7 +35,7 @@ struct ContentView: View {
                 Spacer()
                 
                 Text("\(currentNumber)")
-                    .font(.system(size: 72, weight: .light, design: .serif))
+                    .font(.system(size: 72, weight: .regular, design: .serif))
                     .foregroundStyle(.teal)
                     .padding(.top, 30)
                 
